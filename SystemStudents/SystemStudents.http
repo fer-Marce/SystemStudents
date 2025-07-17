@@ -1,0 +1,6 @@
+@SystemStudents_HostAddress = http://localhost:5006
+
+GET {{SystemStudents_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
